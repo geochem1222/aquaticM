@@ -1,5 +1,5 @@
 window.PAPER_TRACKER_DATA = {
-  "updated_at": "2026-12-01T09:55:54.860663+00:00",
+  "updated_at": "2026-12-02T16:47:48.295461+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -134,7 +134,7 @@ window.PAPER_TRACKER_DATA = {
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "fresh_records_before_merge": 5,
+    "fresh_records_before_merge": 9,
     "existing_records_after_filter": 1086,
     "total_records_after_merge": 1086,
     "query_limit": null,
