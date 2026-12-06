@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:55:09.770615+00:00",
+  "updated_at": "2026-12-06T02:20:29.704748+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -134,7 +134,7 @@
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "fresh_records_before_merge": 9,
+    "fresh_records_before_merge": 2,
     "existing_records_after_filter": 1086,
     "total_records_after_merge": 1086,
     "query_limit": null,
