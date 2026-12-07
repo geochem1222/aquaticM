@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:20:29.704748+00:00",
+  "updated_at": "2026-12-07T02:33:34.987944+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -134,9 +134,9 @@
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "fresh_records_before_merge": 2,
+    "fresh_records_before_merge": 19,
     "existing_records_after_filter": 1086,
-    "total_records_after_merge": 1086,
+    "total_records_after_merge": 1088,
     "query_limit": null,
     "retmax": 5000,
     "existing_records_before_update": 1086,
@@ -7194,6 +7194,37 @@
           "CorpusId": 85926955
         }
       }
+    },
+    {
+      "id": "3f8b1c5e81eba1db49a0e39b5155f4d31e909757",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1007/s12237-026-01847-7",
+      "title": "The Relationship Between Carbonate Chemistry, Estuarine Metabolism, and Spring-Neap Tidal Cycles in a Northern Temperate Estuary",
+      "authors": [
+        "C. M. Liberti",
+        "J. Testa",
+        "Lawrence M. Mayer",
+        "J. Salisbury",
+        "Everett J. Rzeszowski",
+        "D. Brady"
+      ],
+      "journal": "Estuaries and Coasts",
+      "publication_date": "2026-12-01",
+      "abstract": "Many estuaries are highly productive areas for shellfish aquaculture while also subject to low alkalinity and reduced aragonite saturation state (ΩAr) from both offshore and freshwater sources. The interaction of these source water conditions combine with biological processes can produce highly variable ΩAr. To better understand how ΩAr changes across daily to seasonal timescales, this study characterized aragonite saturation state dynamics in the largest oyster growing region in northern New England, the Damariscotta River estuary, Maine, using hourly buoy data and discrete samples collected during the 2018 oyster growing season. ΩAr ranged from 1.0 to 2.5 between late May and early October, with seasonal variability predominantly controlled by temperature and salinity, and sub-seasonal variability driven by ecosystem metabolism. Spring-neap tidal cycles were a prominent driver of sub-seasonal variability: spring tides increased turbidity, nitrate, and water column respiration while suppressing primary production, dissolved oxygen, and ΩAr. Aragonite saturation state was normalized for temperature and salinity to isolate biological drivers, and a Generalized Additive Model confirmed dissolved oxygen, chlorophyll, and nitrate as the dominant biological predictors of ΩAr variability. The lowest ΩAr conditions occurred during the early season when cold temperatures reduced saturation state, with spring tides further reducing ΩAr. Given this, we recommend growers avoid out planting juvenile shellfish during these early season spring tides, as delaying by a week can greatly improve carbonate chemistry conditions. Neap tides produced peaks in normalized ΩAr averaging 1.84 compared to a seasonal mean of 1.61, with a seasonal maximum of 2.15 in mid-to-late August, coinciding with low turbidity and high primary production, potentially driven by peak oyster filtration rates. These findings have implications for aquaculture site selection, water quality management, and projecting future acidification scenarios.",
+      "url": "https://www.semanticscholar.org/paper/3f8b1c5e81eba1db49a0e39b5155f4d31e909757",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12237-026-01847-7.pdf",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 125,
+      "references": [],
+      "tags": [
+        "metabolism",
+        "model",
+        "oxygen",
+        "river",
+        "wetland"
+      ]
     },
     {
       "id": "86d5301f5b2d201084ae4a0ee7340ebed6890f71",
@@ -51246,6 +51277,32 @@
           "CorpusId": 258161372
         }
       }
+    },
+    {
+      "id": "0edabe0781922f717caeb009855382e8a172a1ba",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "",
+      "title": "Warrego and Darling rivers Selected Area 2021-22 - Appendix C Food Webs",
+      "authors": [
+        "L. Frost",
+        "M. Shakya",
+        "I. Growns",
+        "S. Mika"
+      ],
+      "journal": "RUNE (Research UNE)",
+      "publication_date": "2022-01-01",
+      "abstract": "A key objective of the Basin-wide Environmental Watering Strategy is ‘Improved Ecological Processes’ based on more productive and diverse food webs and ecological communities supported by the increased movement of carbon and nutrients. In turn, achieving these productivity and water quality objectives supports the Basin Plan Objectives of improving the life cycle completion of key plants and animals, and meeting the needs of the fish and waterbird community. Water quality and stream metabolism are both responsive to flow management and interact to regulate rates of energy production that underpin many ecological processes to form the basis of riverine food webs. Therefore, key Basin Environmental Watering Strategy targets of successful fish and waterbird recruitment can only be achieved if environmental water delivers sufficient energy resources that are both available to, and accessible by aquatic biota. The production and transfer of energy within an ecosystem (ecosystem energetics) is a key functional process, fundamental to determining population and community structure and productivity. The production and transfer of energy in an ecosystem begins with nutrient and light availability driving primary production, in-turn creating basal resources that are transferred along a myriad of pathways to higher order consumers. Water for the environment influences water quality (nutrients, temperature, light, and salinity), which in turn can regulate rates of metabolism and productivity (carbon and energy availability) and this energy fuels the trophic carrying capacity of food webs (microinvertebrates and macroinvertebrates) that support fish and waterbird recruitment. This chapter integrates these fundamental ecosystem processes, linking environmental watering actions to water quality, energy production and understanding the potential food web responses within key habitats of the Warrego-Darling/Baaka (Selected Area).",
+      "url": "https://www.semanticscholar.org/paper/0edabe0781922f717caeb009855382e8a172a1ba",
+      "pdf_url": "https://www.dcceew.gov.au/sites/default/files/documents/junction-warrego-darling-selected-area-2021-22-annual-summary-report-appendix-c.pdf",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 2,
+      "references": [],
+      "tags": [
+        "metabolism",
+        "river"
+      ]
     },
     {
       "id": "6d22d82cf67038d61cffb72810e73eaa45c6cac4",
