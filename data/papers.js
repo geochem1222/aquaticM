@@ -1,5 +1,5 @@
 window.PAPER_TRACKER_DATA = {
-  "updated_at": "2026-12-07T02:33:34.987944+00:00",
+  "updated_at": "2026-12-08T07:10:07.373193+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -134,12 +134,12 @@ window.PAPER_TRACKER_DATA = {
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "fresh_records_before_merge": 19,
-    "existing_records_after_filter": 1086,
-    "total_records_after_merge": 1088,
+    "fresh_records_before_merge": 22,
+    "existing_records_after_filter": 1088,
+    "total_records_after_merge": 1089,
     "query_limit": null,
     "retmax": 5000,
-    "existing_records_before_update": 1086,
+    "existing_records_before_update": 1088,
     "fresh_fetch_target": 5000,
     "fetch_mode": "bulk backfill",
     "cache_mode": "merge existing papers; fetch only new candidates when cache is warm",
@@ -7526,6 +7526,32 @@ window.PAPER_TRACKER_DATA = {
           "CorpusId": 229145642
         }
       }
+    },
+    {
+      "id": "4081f2a35f0dd4b777671a11443e047aa8daa55b",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "",
+      "title": "Estudio de las interacciones microbianas de comunidades planctónicas en gradientes ambientales",
+      "authors": [
+        "S. Piriz"
+      ],
+      "journal": "RODIN Project",
+      "publication_date": "2020-02-14",
+      "abstract": "Microbial communities play a primordial role in the biogeochemical cycles in nature. Phytoplankton and bacterioplankton are at the base of the microbial food web in aquatic systems, being the main producer and decomposer of organic carbon, respectively. In aquatic systems, these communities are controlled by the characteristic dynamism and heterogeneity of the environmental variables in pelagic ecosystems. One of the best ways to understand how communities are affected by environmental variables is by studying ecological gradients, which are progressive spatiotemporal changes of biotic and/or abiotic characteristics within an ecosystem. Many ecosystems present remarkable environmental gradients in which the interactions between the microbial communities and the effect these strong abiotic gradients have on them are poorly known. Without this information it is difficult to predict how the structure of microbial community, its functionality and in a greater extent the ecosystem itself, might respond to future environmental changes. Here we show how the microbial communities and their interactions in the environmental gradients studied here, a longitudinal transect in a tropical estuary and a vertical gradient in an acid reservoir, are strongly affected by the changes in the environmental conditions in space and time. In the tropical estuary, a marked zonation in terms of productivity was observed from the head to the mouth of the estuary, being daily net production only positive in the middle of the estuarine gradient. The strong dissolved organic carbon inflows to the tropical estuary during the rainy season could potentially change the ecosystem to a system driven in a higher degree by allochthonous carbon leading to a higher importance of bacterioplankton activity. In contrast, during the dry season, remarkable direct (by dissolved organic carbon) and indirect (by competition) coupling between phyto- and bacterioplankton groups were revealed from the co-occurrence patterns. In the acid reservoir, during stratification, a strong coupling between the phytoplankton that forms a deep chlorophyll maximum in the metalimnion and the bacterial carbon dioxide production in the hypolimnion was demonstrated by a 1-D reactive transport model, indicating that inorganic carbon can be the limiting nutrient for phytoplankton community in acid lakes. The taxonomic composition and single-cell traits of bacterioplankton changed in parallel between stratification and mixing seasons suggesting that both structural levels of this community are linked each other and are affected by the same environmental variables. Overall, our results demonstrate how the environmental gradients affect the microbial communities at different levels, including single cell characteristics, physiology, taxonomic structure, spatiotemporal distributions of different populations and ecosystem level properties like net ecosystem production and metabolism. This multilevel approach is essential to understand the ecological function of the microbial community in complex ecosystems and predict future changes in response to climate and anthropogenic forcing.",
+      "url": "https://www.semanticscholar.org/paper/4081f2a35f0dd4b777671a11443e047aa8daa55b",
+      "pdf_url": "http://hdl.handle.net/10498/22660",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 0,
+      "references": [],
+      "tags": [
+        "lake",
+        "metabolism",
+        "microbe",
+        "model",
+        "wetland"
+      ]
     },
     {
       "id": "e77659e8429d657770278ddba6ccd99a9d689130",
