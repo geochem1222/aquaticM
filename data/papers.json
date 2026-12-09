@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:10:07.373193+00:00",
+  "updated_at": "2026-12-09T05:44:26.205579+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -134,12 +134,12 @@
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "fresh_records_before_merge": 22,
-    "existing_records_after_filter": 1088,
+    "fresh_records_before_merge": 2,
+    "existing_records_after_filter": 1089,
     "total_records_after_merge": 1089,
     "query_limit": null,
     "retmax": 5000,
-    "existing_records_before_update": 1088,
+    "existing_records_before_update": 1089,
     "fresh_fetch_target": 5000,
     "fetch_mode": "bulk backfill",
     "cache_mode": "merge existing papers; fetch only new candidates when cache is warm",
