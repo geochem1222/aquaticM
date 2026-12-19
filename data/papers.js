@@ -1,5 +1,5 @@
 window.PAPER_TRACKER_DATA = {
-  "updated_at": "2026-12-19T00:30:18.045267+00:00",
+  "updated_at": "2026-12-19T23:53:58.689212+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -134,12 +134,12 @@ window.PAPER_TRACKER_DATA = {
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "fresh_records_before_merge": 20,
-    "existing_records_after_filter": 1089,
-    "total_records_after_merge": 1091,
+    "fresh_records_before_merge": 23,
+    "existing_records_after_filter": 1091,
+    "total_records_after_merge": 1092,
     "query_limit": null,
     "retmax": 5000,
-    "existing_records_before_update": 1089,
+    "existing_records_before_update": 1091,
     "fresh_fetch_target": 5000,
     "fetch_mode": "bulk backfill",
     "cache_mode": "merge existing papers; fetch only new candidates when cache is warm",
@@ -7196,7 +7196,7 @@ window.PAPER_TRACKER_DATA = {
       }
     },
     {
-      "id": "3f8b1c5e81eba1db49a0e39b5155f4d31e909757",
+      "id": "2cd98f1bd6f95ebe916b91205dd1035708f0c7c6",
       "source": "Semantic Scholar",
       "pmid": "",
       "doi": "10.1007/s12237-026-01847-7",
@@ -7204,7 +7204,7 @@ window.PAPER_TRACKER_DATA = {
       "authors": [
         "C. M. Liberti",
         "J. Testa",
-        "Lawrence M. Mayer",
+        "L. Mayer",
         "J. Salisbury",
         "Everett J. Rzeszowski",
         "D. Brady"
@@ -7212,11 +7212,11 @@ window.PAPER_TRACKER_DATA = {
       "journal": "Estuaries and Coasts",
       "publication_date": "2026-12-01",
       "abstract": "Many estuaries are highly productive areas for shellfish aquaculture while also subject to low alkalinity and reduced aragonite saturation state (ΩAr) from both offshore and freshwater sources. The interaction of these source water conditions combine with biological processes can produce highly variable ΩAr. To better understand how ΩAr changes across daily to seasonal timescales, this study characterized aragonite saturation state dynamics in the largest oyster growing region in northern New England, the Damariscotta River estuary, Maine, using hourly buoy data and discrete samples collected during the 2018 oyster growing season. ΩAr ranged from 1.0 to 2.5 between late May and early October, with seasonal variability predominantly controlled by temperature and salinity, and sub-seasonal variability driven by ecosystem metabolism. Spring-neap tidal cycles were a prominent driver of sub-seasonal variability: spring tides increased turbidity, nitrate, and water column respiration while suppressing primary production, dissolved oxygen, and ΩAr. Aragonite saturation state was normalized for temperature and salinity to isolate biological drivers, and a Generalized Additive Model confirmed dissolved oxygen, chlorophyll, and nitrate as the dominant biological predictors of ΩAr variability. The lowest ΩAr conditions occurred during the early season when cold temperatures reduced saturation state, with spring tides further reducing ΩAr. Given this, we recommend growers avoid out planting juvenile shellfish during these early season spring tides, as delaying by a week can greatly improve carbonate chemistry conditions. Neap tides produced peaks in normalized ΩAr averaging 1.84 compared to a seasonal mean of 1.61, with a seasonal maximum of 2.15 in mid-to-late August, coinciding with low turbidity and high primary production, potentially driven by peak oyster filtration rates. These findings have implications for aquaculture site selection, water quality management, and projecting future acidification scenarios.",
-      "url": "https://www.semanticscholar.org/paper/3f8b1c5e81eba1db49a0e39b5155f4d31e909757",
+      "url": "https://www.semanticscholar.org/paper/2cd98f1bd6f95ebe916b91205dd1035708f0c7c6",
       "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12237-026-01847-7.pdf",
       "citation_count": 0,
       "influential_citation_count": 0,
-      "reference_count": 125,
+      "reference_count": 134,
       "references": [],
       "tags": [
         "metabolism",
@@ -49388,6 +49388,30 @@ window.PAPER_TRACKER_DATA = {
           "CorpusId": 257144222
         }
       }
+    },
+    {
+      "id": "01d953c4c7cbff202fd71cbeeff7a2b3c109487d",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.31223/x5nw7x",
+      "title": "Scaling the primary production of lakes",
+      "authors": [
+        "B. Cael",
+        "D. Seekell"
+      ],
+      "journal": "",
+      "publication_date": "2022-01-01",
+      "abstract": "Kleiber’s ¾-scaling Law for metabolism with mass is one of the most striking regularities in the biological sciences. We demonstrate that whole-lake primary production scales to the ¾-power of lake volume, consistent with Kleiber’s Law but not explicable by analogy to theories developed for individual organisms. Instead, dimensional analysis offers a simple explanation. Because Earth's topography is self-affine and whole-lake primary production scales isometrically with lake area after accounting for latitudinal gradients in temperature and insolation, sub-linear scaling for primary production by volume emerges; the ¾ scaling exponent derives from global-scale differences between vertical and horizontal scaling of topography. From these patterns we make novel inferences about lakes' global annual productivity, photosynthetic efficiency, trophic structure, and role in the carbon cycle. More generally, our study suggests there are multiple paths to realizing ¾-scaling of metabolism rather than a single unifying law, at least when comparing across levels of biological organization.",
+      "url": "https://www.semanticscholar.org/paper/01d953c4c7cbff202fd71cbeeff7a2b3c109487d",
+      "pdf_url": "https://eartharxiv.org/repository/object/3462/download/6914/",
+      "citation_count": 1,
+      "influential_citation_count": 0,
+      "reference_count": 28,
+      "references": [],
+      "tags": [
+        "lake",
+        "metabolism"
+      ]
     },
     {
       "id": "6597e255f32f90dce702a34fbc513d6087368c9b",
