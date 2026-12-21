@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:53:58.689212+00:00",
+  "updated_at": "2026-12-21T00:26:15.123685+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -134,12 +134,12 @@
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "fresh_records_before_merge": 23,
-    "existing_records_after_filter": 1091,
-    "total_records_after_merge": 1092,
+    "fresh_records_before_merge": 25,
+    "existing_records_after_filter": 1092,
+    "total_records_after_merge": 1094,
     "query_limit": null,
     "retmax": 5000,
-    "existing_records_before_update": 1091,
+    "existing_records_before_update": 1092,
     "fresh_fetch_target": 5000,
     "fetch_mode": "bulk backfill",
     "cache_mode": "merge existing papers; fetch only new candidates when cache is warm",
@@ -31329,6 +31329,31 @@
       }
     },
     {
+      "id": "b770325fab5d901b6b0f8bbc402166f2ea79448f",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1080/20442041.2025.2544581",
+      "title": "Year-round daytime pCO2 undersaturation in an instream series of urban reservoirs with a history of harmful algal blooms",
+      "authors": [
+        "R. Patiño",
+        "Samantha Lehker"
+      ],
+      "journal": "INLAND WATERS",
+      "publication_date": "2025-10-23",
+      "abstract": "ABSTRACT Daytime water quality was determined monthly over 2 years in an instream series of 4 urban reservoirs with recurring blooms of Prymnesium parvum, a cool-season toxigenic species. Temperature, pH, and laboratory-measured total alkalinity were used to estimate pCO2. System-wide, pCO2 was negatively associated with dissolved oxygen. Chlorophyll a, phycocyanin (cyanobacterial pigment), and P. parvum were negatively associated with pCO2 and positively with dissolved oxygen. Three reservoirs were productive and, during daytime, pCO2-undersaturated year-round or near-year-round, while a fourth reservoir (third in the series) was unproductive and mostly pCO2-oversaturated. Seasonal patterns of phycocyanin and chlorophyll a indicated that cyanobacterial and eukaryotic (P. parvum included) phytoplankton growth drives daytime CO2 depletion in the productive reservoirs during the warm and cool seasons, respectively. The system’s moderate alkalinity (HCO3−) may serve as an alternative carbon source for photosynthesis; however, the persistent depletion of CO2 and the energetic cost of using HCO3− are consistent with a scenario where phytoplankton growth is CO2 limited. Daytime pCO2 undersaturation across seasons has been rarely reported, but this study indicated it occurs more often than recognized. The nonmonotonic spatial patterns in productivity and carbonate system conditions across the study reservoirs indicate that localized influences from a heterogeneous urban landscape may help shape individual lake metabolism.",
+      "url": "https://www.semanticscholar.org/paper/b770325fab5d901b6b0f8bbc402166f2ea79448f",
+      "pdf_url": "",
+      "citation_count": 1,
+      "influential_citation_count": 0,
+      "reference_count": 53,
+      "references": [],
+      "tags": [
+        "lake",
+        "metabolism",
+        "oxygen"
+      ]
+    },
+    {
       "id": "0dabfd5be27d40c58d5ff81eff79d3ffa245afb6",
       "source": "Semantic Scholar",
       "pmid": "",
@@ -52708,6 +52733,29 @@
           "CorpusId": 99913867
         }
       }
+    },
+    {
+      "id": "830f7c9583fc4302e6719224a36e981942be37f5",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "",
+      "title": "Interactive comment on “ Hydromorphological restoration stimulates river ecosystem metabolism ” by Benjamin Kupilas",
+      "authors": [
+        "Benjamin Kupilas"
+      ],
+      "journal": "",
+      "publication_date": "2016-01-01",
+      "abstract": "",
+      "url": "https://www.semanticscholar.org/paper/830f7c9583fc4302e6719224a36e981942be37f5",
+      "pdf_url": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 1,
+      "references": [],
+      "tags": [
+        "metabolism",
+        "river"
+      ]
     },
     {
       "id": "7c5e3252ebda71f95f26065f1dbf1a5ca344f17a",
