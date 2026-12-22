@@ -1,5 +1,5 @@
 window.PAPER_TRACKER_DATA = {
-  "updated_at": "2026-12-21T00:26:15.123685+00:00",
+  "updated_at": "2026-12-22T02:42:50.538332+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -134,12 +134,12 @@ window.PAPER_TRACKER_DATA = {
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "fresh_records_before_merge": 25,
-    "existing_records_after_filter": 1092,
+    "fresh_records_before_merge": 21,
+    "existing_records_after_filter": 1094,
     "total_records_after_merge": 1094,
     "query_limit": null,
     "retmax": 5000,
-    "existing_records_before_update": 1092,
+    "existing_records_before_update": 1094,
     "fresh_fetch_target": 5000,
     "fetch_mode": "bulk backfill",
     "cache_mode": "merge existing papers; fetch only new candidates when cache is warm",
