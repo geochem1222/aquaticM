@@ -1,5 +1,5 @@
 window.PAPER_TRACKER_DATA = {
-  "updated_at": "2026-12-23T01:24:54.019711+00:00",
+  "updated_at": "2026-12-24T01:29:28.419221+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -134,9 +134,9 @@ window.PAPER_TRACKER_DATA = {
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "fresh_records_before_merge": 9,
+    "fresh_records_before_merge": 17,
     "existing_records_after_filter": 1094,
-    "total_records_after_merge": 1094,
+    "total_records_after_merge": 1095,
     "query_limit": null,
     "retmax": 5000,
     "existing_records_before_update": 1094,
@@ -4423,6 +4423,36 @@ window.PAPER_TRACKER_DATA = {
           "CorpusId": 213333979
         }
       }
+    },
+    {
+      "id": "965693c0a80872f27beedfed43962888ebdac804",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1002/eco.70321",
+      "title": "Flow Regulation Reshapes River Metabolism Across Habitat and Reach Scales",
+      "authors": [
+        "Tara McKinnon",
+        "F. Tromboni",
+        "Suzanne J. Rhoades",
+        "S. Poulson",
+        "Sudeep Chandra"
+      ],
+      "journal": "Ecohydrology",
+      "publication_date": "2026-12-01",
+      "abstract": "\n \n Flow alterations caused by the damming and diverting of rivers lead to significant downstream changes in geomorphology, ecology and nutrient cycling. River metabolism can also be altered, but the extent and direction of these changes remain poorly understood. We compared metabolic patterns between upstream and downstream reaches of a temperate headwater river with a large water diversion. We used chamber incubations to quantify differences between hydrologic unit (riffle and pool) metabolism and the oxygen isotope fractionation factor during respiration (\n α\n R\n ). To assess differences in reach‐scale metabolism, we used Bayesian modelling of oxygen concentration, temperature and light. When corrected for biofilm organic matter, riffles below the diversion showed higher gross primary production and net ecosystem production than riffles above the diversion, whereas pools showed little difference between locations. Below the diversion,\n α\n R\n was closer to a value of 1 than above the diversion, indicating lower oxygen isotope fractionation during respiration. Together, these patterns may reflect differences in biofilm composition or structure between locations, with the magnitude of these differences varying between unit types. Reach‐scale modelling indicated greater heterotrophy below the diversion (−2.98 ± 0.08 g O\n 2\n m\n −2\n  day\n −1\n below vs. −0.92 ± 0.11 g O\n 2\n m\n −2\n  day\n −1\n above the diversion), which contrasts with decreases in heterotrophy reported in other flow‐modified rivers. These findings demonstrate the importance of considering habitat‐specific responses when evaluating ecosystem metabolism, while also pointing to the need for a better understanding of how flow modifications affect reach‐scale metabolism across diverse river systems and flow conditions.\n",
+      "url": "https://www.semanticscholar.org/paper/965693c0a80872f27beedfed43962888ebdac804",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eco.70321",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 31,
+      "references": [],
+      "tags": [
+        "isotope",
+        "metabolism",
+        "microbe",
+        "model",
+        "river"
+      ]
     },
     {
       "id": "3aaae99c4f6b87131d075c057f43b02c0be39263",
