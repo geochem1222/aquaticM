@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:52:23.288715+00:00",
+  "updated_at": "2026-12-31T01:44:36.241976+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -134,7 +134,7 @@
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "fresh_records_before_merge": 5,
+    "fresh_records_before_merge": 19,
     "existing_records_after_filter": 1095,
     "total_records_after_merge": 1095,
     "query_limit": null,
@@ -37727,6 +37727,54 @@
       }
     },
     {
+      "id": "4d8a425e53c56f1911567db4ca6ca17d9c61700a",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.5194/bg-22-6137-2025",
+      "title": "Water column respiration in the Yakima River basin is explained by temperature, nutrients, and suspended solids",
+      "authors": [
+        "Maggi Laan",
+        "S. Fulton",
+        "V. Garayburu-Caruso",
+        "Morgan E. Barnes",
+        "M. Borton",
+        "Xing-Yuan Chen",
+        "Y. Farris",
+        "Brieanne Forbes",
+        "A. Goldman",
+        "S. Grieger",
+        "R. Hall",
+        "Matthew Kaufman",
+        "Xin-Ming Lin",
+        "Erin L. M. Zionce",
+        "Sophia Mckever",
+        "A. Myers-Pigg",
+        "Opal Otenburg",
+        "Aaron Pelly",
+        "Huiying Ren",
+        "Lupita Renteria",
+        "T. Scheibe",
+        "K. Son",
+        "J. Tagestad",
+        "J. Torgeson",
+        "J. Stegen"
+      ],
+      "journal": "Biogeosciences",
+      "publication_date": "2025-10-28",
+      "abstract": "Abstract. Understanding aquatic ecosystem metabolism involves the study of two key processes: carbon fixation via primary production and organic C mineralization as total ecosystem respiration (ERtot). In streams and rivers, ERtot includes respiration in the water column (ERwc) and in the sediments (ERsed). While literature surveys suggest that ERsed is often a dominant contributor to ERtot, recent studies indicate that the relative influence of sediment-associated processes versus water column processes can fluctuate along the river continuum. Still, a comprehensive understanding of the factors contributing to these shifts within basins and across stream orders is needed. Here, we contribute to this need by measuring ERwc and aqueous chemistry across 47 sites in the Yakima River basin, Washington, USA. We find that ERwc rates vary throughout the basin during baseflow conditions, ranging from 0 to −7.38 g O2 m−3 d−1, and encompass the entire range of ERwc rates from previous work. Additionally, by comparing to ERtot estimates for rivers across the contiguous United States, we suggest that the contribution of ERwc rates to reach-scale ERtot rates across the Yakima River basin is likely highly variable, but we do not test this directly. We observe that ERwc is locally controlled by temperature, dissolved organic carbon, total dissolved nitrogen, and total suspended solids, which explains 49 % of ERwc variability across the basin using Least Absolute Shrinkage and Selection Operator (LASSO) regression. Our findings highlight the potential relevance of water column processes in aquatic ecosystem metabolism across the entire stream network and that these influences are likely not predictable simply by knowing the position in the stream network. Our results are generally congruent with previous work in terms of locally influential variables, suggesting that the observed variability and suite of associated environmental factors influencing ERwc are potentially transferable across basins.",
+      "url": "https://www.semanticscholar.org/paper/4d8a425e53c56f1911567db4ca6ca17d9c61700a",
+      "pdf_url": "https://bg.copernicus.org/articles/22/6137/2025/bg-22-6137-2025.pdf",
+      "citation_count": 4,
+      "influential_citation_count": 0,
+      "reference_count": 76,
+      "references": [],
+      "tags": [
+        "metabolism",
+        "river",
+        "sediment"
+      ]
+    },
+    {
       "id": "71c5c30e0106ad8f219040a2c6ca73c3d9abb4d3",
       "source": "Semantic Scholar",
       "pmid": "",
@@ -37924,73 +37972,6 @@
         "external_ids": {
           "DOI": "10.1007/s10750-023-05296-2",
           "CorpusId": 259686386
-        }
-      }
-    },
-    {
-      "id": "3afe1fc30d9ff3cd0cec918bc91a80b954e36141",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.5194/bg-22-6137-2025",
-      "title": "Water column respiration in the Yakima River basin is explained by temperature, nutrients, and suspended solids",
-      "authors": [
-        "Maggi Laan",
-        "Stephanie G Fulton",
-        "V. Garayburu‐Caruso",
-        "M. E. Barnes",
-        "M. Borton",
-        "Xingyuan Chen",
-        "Yuliya Farris",
-        "Brieanne Forbes",
-        "Amy E. Goldman",
-        "S. Grieger",
-        "Robert O. Hall, Jr.",
-        "Matthew H. Kaufman",
-        "Xinming Lin",
-        "Erin Zionce",
-        "Sophia A. McKever",
-        "A. Myers‐Pigg",
-        "Opal Otenburg",
-        "Aaron C. Pelly",
-        "Huiying Ren",
-        "Lupita Renteria",
-        "T. Scheibe",
-        "Kyongho Son",
-        "Jerry Tagestad",
-        "J. Torgeson",
-        "J. Stegen"
-      ],
-      "journal": "Biogeosciences",
-      "publication_date": "2025-10-28",
-      "abstract": "Abstract. Understanding aquatic ecosystem metabolism involves the study of two key processes: carbon fixation via primary production and organic C mineralization as total ecosystem respiration (ERtot). In streams and rivers, ERtot includes respiration in the water column (ERwc) and in the sediments (ERsed). While literature surveys suggest that ERsed is often a dominant contributor to ERtot, recent studies indicate that the relative influence of sediment-associated processes versus water column processes can fluctuate along the river continuum. Still, a comprehensive understanding of the factors contributing to these shifts within basins and across stream orders is needed. Here, we contribute to this need by measuring ERwc and aqueous chemistry across 47 sites in the Yakima River basin, Washington, USA. We find that ERwc rates vary throughout the basin during baseflow conditions, ranging from 0 to −7.38 g O2 m−3 d−1, and encompass the entire range of ERwc rates from previous work. Additionally, by comparing to ERtot estimates for rivers across the contiguous United States, we suggest that the contribution of ERwc rates to reach-scale ERtot rates across the Yakima River basin is likely highly variable, but we do not test this directly. We observe that ERwc is locally controlled by temperature, dissolved organic carbon, total dissolved nitrogen, and total suspended solids, which explains 49 % of ERwc variability across the basin using Least Absolute Shrinkage and Selection Operator (LASSO) regression. Our findings highlight the potential relevance of water column processes in aquatic ecosystem metabolism across the entire stream network and that these influences are likely not predictable simply by knowing the position in the stream network. Our results are generally congruent with previous work in terms of locally influential variables, suggesting that the observed variability and suite of associated environmental factors influencing ERwc are potentially transferable across basins.",
-      "url": "https://www.semanticscholar.org/paper/3afe1fc30d9ff3cd0cec918bc91a80b954e36141",
-      "pdf_url": "",
-      "citation_count": 2,
-      "influential_citation_count": 0,
-      "reference_count": 80,
-      "references": [],
-      "tags": [
-        "metabolism",
-        "river",
-        "sediment"
-      ],
-      "semantic_scholar": {
-        "paper_id": "3afe1fc30d9ff3cd0cec918bc91a80b954e36141",
-        "tldr": "",
-        "fields_of_study": [],
-        "s2_fields_of_study": [
-          {
-            "category": "Environmental Science",
-            "source": "s2-fos-model"
-          }
-        ],
-        "publication_types": [
-          "JournalArticle",
-          "Review"
-        ],
-        "external_ids": {
-          "DOI": "10.5194/bg-22-6137-2025",
-          "CorpusId": 277849870
         }
       }
     },
