@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:44:36.241976+00:00",
+  "updated_at": "2027-01-01T01:55:24.333874+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -134,9 +134,9 @@
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "fresh_records_before_merge": 19,
+    "fresh_records_before_merge": 20,
     "existing_records_after_filter": 1095,
-    "total_records_after_merge": 1095,
+    "total_records_after_merge": 1098,
     "query_limit": null,
     "retmax": 5000,
     "existing_records_before_update": 1095,
@@ -6089,6 +6089,41 @@
           "PubMed": "30884086"
         }
       }
+    },
+    {
+      "id": "d36881a42542da7c7dcdc05284dc03fe37a3ab51",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.5194/bg-20-2347-2023",
+      "title": "Biogeochemical processes captured by carbon isotopes in redox-stratified water columns: a comparative study of four modern stratified lakes along an alkalinity gradient",
+      "authors": [
+        "R. Havas",
+        "C. Thomazo",
+        "M. Iniesto",
+        "D. Jézéquel",
+        "D. Moreira",
+        "Rosaluz Tavera",
+        "J. Caumartin",
+        "É. Muller",
+        "P. López-García",
+        "K. Benzerara"
+      ],
+      "journal": "Biogeosciences",
+      "publication_date": "2023-06-21",
+      "abstract": "Abstract. Redox-stratified water columns are a prevalent feature of the Earth's\nhistory, and ongoing environmental changes tend to promote a resurgence of\nsuch settings. Studying modern redox-stratified environments has improved\nour understanding of biogeochemical processes and element cycling in such\nwater columns. These settings are associated with peculiar carbon\nbiogeochemical cycling, owing to a layered distribution of biological\nprocesses in relation to oxidant availability. Metabolisms from distinct\nbiogeochemical layers are diverse and may differently imprint the\nsedimentological record. Paired carbon isotope compositions of organic\nmatter and carbonates, which are commonly used to characterize these\necological dynamics, can thus vary from one stratified environment to\nanother. Changes in the organic/inorganic carbon sources and mass balance\ncan further complicate the isotopic message in stratified environments.\nBetter understanding of these multifaceted carbon isotope signals requires\nfurther evaluation of how the processes occurring in redox-stratified water\ncolumns are transferred to the sediments. We therefore characterized and\ncompared the isotopic signatures of dissolved inorganic carbon (DIC),\ncarbonate, and organic matter reservoirs at different depths in the water\ncolumn and upper sediments of four stratified Mexican lakes that follow a\ngradient of alkalinity and salinity. Comparing these systems shows strong\ndiversity in the carbon isotope signals of the water column and sediments.\nDifferences in inorganic carbon isotope signatures arise primarily from the\nsize of the DIC reservoir, buffering the expression of redox-dependent\nbiological processes as alkalinity increases. Combining this isotopic\ndataset with water column physicochemical parameters allows us to identify\noxygenic photosynthesis and aerobic respiration in the four lakes studied,\nwhile anoxygenic photosynthesis is evidenced in only two of them.\nSedimentary organic matter does not originate from the same water column\nlayers in the four lakes, highlighting the ecological variability that can\nstem from different stratified water columns and how it is transferred or\nnot to the sedimentary record. The least alkaline lake shows higher\nisotopic\nvariability and signatures typical of methanogenesis in the sediment\nporewaters. This metabolism, however, does not leave diagnostic isotopic\nsignatures in the sedimentary archives (organic matter and carbonates),\nunderlining the fact that even when alkalinity does not strongly buffer the\ninorganic carbon reservoir, a comprehensive picture of the active\nbiogeochemical carbon cycling is not necessarily transferred to the\ngeological record.\n",
+      "url": "https://www.semanticscholar.org/paper/d36881a42542da7c7dcdc05284dc03fe37a3ab51",
+      "pdf_url": "https://bg.copernicus.org/articles/20/2347/2023/bg-20-2347-2023.pdf",
+      "citation_count": 9,
+      "influential_citation_count": 0,
+      "reference_count": 117,
+      "references": [],
+      "tags": [
+        "isotope",
+        "lake",
+        "metabolism",
+        "oxygen",
+        "sediment"
+      ]
     },
     {
       "id": "529f5b37053b2b7e201ec2775f385e292c8a3d45",
@@ -15390,6 +15425,37 @@
         "microbe",
         "model",
         "river"
+      ]
+    },
+    {
+      "id": "ce117a3cb91423cdf46fb0f12a1fcf2668cc8e44",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1111/fwb.70359",
+      "title": "Weak Correspondence Between Modelled Ecosystem Metabolism and Macroinvertebrate‐Based Surrogates Across Land‐Use Gradients in Afrotropical Headwater Streams",
+      "authors": [
+        "Jacob O. Iteba",
+        "Gideon L. Kuluo",
+        "S. Lubembe",
+        "K. Moenga",
+        "Suzanne R. Jacobs",
+        "L. Breuer",
+        "Frank Masese"
+      ],
+      "journal": "Freshwater Biology",
+      "publication_date": "2026-12-01",
+      "abstract": "\n \n \n \n Ecosystem metabolism is a sensitive functional indicator of carbon processing and disturbance in streams. Macroinvertebrate functional feeding group (FFG) ratios have been proposed as low‐cost surrogates, but their validity in tropical systems, where assemblage structure and body‐size distributions differ markedly from the temperate streams in which production‐to‐respiration (P/R) thresholds were calibrated, has rarely been tested.\n \n \n We examined the correspondence between modelled ecosystem metabolism and FFG‐based surrogates across a land‐use gradient in the headwater streams of the Sondu‐Miriu River basin, Kenya, during dry and wet seasons.\n \n \n Gross primary production (GPP) and ecosystem respiration (ER) were estimated using Bayesian diel oxygen modelling across 24 streams spanning four land‐use types. FFG‐derived P/R ratios were compared with modelled GPP:ER ratios.\n \n \n \n Modelled GPP (1.69–4.72 g O\n 2\n m\n −2\n d\n −1\n ) and ER (−8.90 to −13.23 g O\n 2\n m\n −2\n d\n −1\n ) fell within tropical stream ranges. Land‐use was associated with differences in GPP (dry season), NEP (wet season) and GPP:ER (both seasons), whereas FFG abundance and biomass showed no significant response to land‐use or season, with collector‐gatherer abundance being the only group that differed significantly among land‐use types. Despite being numerically scarce, shredders dominated community biomass through large‐bodied freshwater crabs and tipulids, generating strong divergence between abundance‐ and biomass‐based P/R ratios. Nutrients, organic matter, turbidity and stream size drove both metabolic and FFG metrics.\n \n \n \n Both approaches consistently classified all streams as heterotrophic, confirming allochthonous energy dependence across the land‐use gradient. However, neither FFG metric significantly tracked site‐level variation in modelled GPP: ER, which may reflect temporal scale mismatches and the limited applicability of externally derived P/R thresholds to Afrotropical assemblages where shredder body‐size asymmetry biases biomass‐based ratios. FFG metrics are best interpreted as complementary indicators of trophic status rather than substitutes for modelled stream metabolism; region‐specific threshold calibration is needed.\n \n \n",
+      "url": "https://www.semanticscholar.org/paper/ce117a3cb91423cdf46fb0f12a1fcf2668cc8e44",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/fwb.70359",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 33,
+      "references": [],
+      "tags": [
+        "metabolism",
+        "model",
+        "river",
+        "sensor"
       ]
     },
     {
@@ -38530,6 +38596,54 @@
           "PubMed": "41565661"
         }
       }
+    },
+    {
+      "id": "3afe1fc30d9ff3cd0cec918bc91a80b954e36141",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.5194/egusphere-2025-1109-rc2",
+      "title": "Comment on egusphere-2025-1109",
+      "authors": [
+        "Maggi Laan",
+        "S. Fulton",
+        "V. Garayburu-Caruso",
+        "Morgan E. Barnes",
+        "M. Borton",
+        "Xing-Yuan Chen",
+        "Y. Farris",
+        "Brieanne Forbes",
+        "A. Goldman",
+        "S. Grieger",
+        "R. Hall",
+        "Matthew Kaufman",
+        "Xin-Ming Lin",
+        "Erin L. M. Zionce",
+        "Sophia Mckever",
+        "A. Myers-Pigg",
+        "Opal Otenburg",
+        "Aaron Pelly",
+        "H. Ren",
+        "Lupita Renteria",
+        "T. Scheibe",
+        "K. Son",
+        "J. Tagestad",
+        "J. Torgeson",
+        "J. Stegen"
+      ],
+      "journal": "",
+      "publication_date": "2025-01-01",
+      "abstract": "Abstract. Understanding aquatic ecosystem metabolism involves the study of two key processes: carbon fixation via primary production and organic C mineralization as total ecosystem respiration (ERtot). In streams and rivers, ERtot includes respiration in the water column (ERwc) and in the sediments (ERsed). While literature surveys suggest that ERsed is often a dominant contributor to ERtot, recent studies indicate that the relative influence of sediment-associated processes versus water column processes can fluctuate along the river continuum. Still, a comprehensive understanding of the factors contributing to these shifts within basins and across stream orders is needed. Here we contribute to this need by measuring ERwc and aqueous chemistry across 47 sites in the Yakima River basin, Washington, USA. We found that ERwc rates varied throughout the basin during baseflow conditions, ranging from –7.38 to 0.36 g O2 m⁻3 d⁻1, and encompassed the entire range of ERwc rates from previous work. Additionally, by comparing to ERtot estimates for rivers across the contiguous United States, we suggest that the contribution of ERwc rates to reach-scale ERtot rates across the Yakima River basin are likely highly variable, but we did not test this directly. We did not observe clear increases in ERwc moving down the stream network, and instead observed that ERwc is locally controlled by temperature, dissolved organic carbon, total dissolved nitrogen, and total suspended solids, which explained 40 % of ERwc variability across the basin. Our findings highlight the potential relevance of water column processes in aquatic ecosystem metabolism across the entire stream network and that these influences are likely not predictable simply via position in the stream network. Our results are generally congruent with previous work in terms of locally-influential variables, suggesting that the observed variability and suite of associated environmental factors influencing ERwc are potentially transferable across basins.",
+      "url": "https://www.semanticscholar.org/paper/3afe1fc30d9ff3cd0cec918bc91a80b954e36141",
+      "pdf_url": "https://doi.org/10.5194/egusphere-2025-1109-rc2",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 35,
+      "references": [],
+      "tags": [
+        "metabolism",
+        "river",
+        "sediment"
+      ]
     },
     {
       "id": "21edb20302befbcddad379749a72124383b7afb8",
